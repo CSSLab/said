@@ -29,7 +29,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--lengths", default="6k,32k,64k")
     ap.add_argument("--thinking", type=int, default=1)
-    ap.add_argument("--n-samples", type=int, default=4)
+    ap.add_argument("--n-samples", type=int, default=16)
     ap.add_argument("--max-tokens", type=int, default=32768)
     ap.add_argument("--temperature", type=float, default=1.0)
     ap.add_argument("--top-p", type=float, default=0.95)
@@ -76,7 +76,7 @@ def main() -> None:
     )
 
     args.out.mkdir(parents=True, exist_ok=True)
-    ks = [k for k in (1, 2, 4) if k <= args.n_samples]
+    ks = [k for k in (1, 2, 4, 8, 16) if k <= args.n_samples]
     cells: dict[str, dict] = {}
 
     with (args.out / "rollouts.jsonl").open("w") as f:
