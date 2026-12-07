@@ -1,0 +1,15 @@
+torch>=2.4
+transformers>=4.51
+vllm>=0.8
+numpy>=1.26
+pandas>=2.2
+pyarrow>=16.0
+datasets>=3.0
+scikit-learn>=1.5
+aiohttp>=3.10
+fastapi>=0.115
+uvicorn>=0.30
+einops>=0.8
+sympy>=1.13
+pylatexenc>=2.10
+scipy>=1.13

@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+/runs/
+/checkpoints/
+/data/
+third_party/verl/
+scripts/train/env.sh
+*.pt
+*.npz
